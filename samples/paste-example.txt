@@ -1,0 +1,12 @@
+Unit 1: Sets, Relations, Functions
+Unit 2: Probability
+- Conditional probability
+- Bayes theorem
+- Random variables
+Unit 3: Statistics
+1. Mean, median and mode
+2. Standard deviation
+3. Correlation
+Chapter 4 - Linear programming
+  Graphical method
+  Simplex method
