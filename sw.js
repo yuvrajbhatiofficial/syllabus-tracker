@@ -1,7 +1,7 @@
 /* Offline support. When you change any file, bump VERSION so phones pick up the new copy. */
 var PREFIX = 'syllabus-';
-var VERSION = PREFIX + 'v1.0.1';
-var FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'core.js', 'app.js'];
+var VERSION = PREFIX + 'v1.0.1-lic1';
+var FILES = ['./', 'index.html', 'license.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'core.js', 'app.js'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
